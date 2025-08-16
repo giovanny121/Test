@@ -14,10 +14,10 @@ const Hero = () => {
   return (
     <section id="accueil" className="relative py-20 lg:py-32 overflow-hidden">
       {/* Background with gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-50 to-amber-50">
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-50 to-slate-100">
         <div className="absolute inset-0 opacity-20">
           <div className="absolute inset-0" style={{
-            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f59e0b' fill-opacity='0.05'%3E%3Ccircle cx='7' cy='7' r='7'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23dc2626' fill-opacity='0.05'%3E%3Ccircle cx='7' cy='7' r='7'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
           }}></div>
         </div>
       </div>
@@ -26,14 +26,14 @@ const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left content */}
           <div className="text-center lg:text-left">
-            <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center bg-red-100 text-red-800 px-4 py-2 rounded-full text-sm font-medium mb-6">
               <Zap className="h-4 w-4 mr-2" />
               Leader en Services Électriques
             </div>
             
             <h1 className="text-4xl lg:text-6xl font-bold text-slate-900 mb-6 leading-tight">
               Step Up Skills
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-orange-600">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-700">
                 {" "}SARL
               </span>
             </h1>
@@ -71,7 +71,7 @@ const Hero = () => {
               <Button
                 size="lg"
                 onClick={() => scrollToSection('services')}
-                className="bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white px-8 py-4 text-lg font-semibold group"
+                className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white px-8 py-4 text-lg font-semibold group"
               >
                 Découvrir nos Services
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -80,7 +80,7 @@ const Hero = () => {
                 size="lg"
                 variant="outline"
                 onClick={() => scrollToSection('contact')}
-                className="border-2 border-slate-300 hover:border-amber-500 text-slate-900 px-8 py-4 text-lg font-semibold hover:bg-amber-50"
+                className="border-2 border-slate-300 hover:border-red-500 text-slate-900 px-8 py-4 text-lg font-semibold hover:bg-red-50"
               >
                 Nous Contacter
               </Button>
@@ -127,8 +127,8 @@ const Hero = () => {
             </div>
             
             {/* Background decorative elements */}
-            <div className="absolute -top-6 -right-6 w-72 h-72 bg-gradient-to-r from-amber-200 to-orange-200 rounded-full blur-3xl opacity-30"></div>
-            <div className="absolute -bottom-6 -left-6 w-72 h-72 bg-gradient-to-r from-blue-200 to-indigo-200 rounded-full blur-3xl opacity-20"></div>
+            <div className="absolute -top-6 -right-6 w-72 h-72 bg-gradient-to-r from-red-200 to-red-300 rounded-full blur-3xl opacity-30"></div>
+            <div className="absolute -bottom-6 -left-6 w-72 h-72 bg-gradient-to-r from-slate-200 to-slate-300 rounded-full blur-3xl opacity-20"></div>
           </div>
         </div>
       </div>

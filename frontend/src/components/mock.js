@@ -10,7 +10,8 @@ export const mockData = {
       rccm: "CD/KIN/RCCM/16-B-8914",
       idNat: "01-F4300-N09045C",
       type: "Entreprise privée"
-    }
+    },
+    ceoImage: "https://images.unsplash.com/photo-1645220127753-e9282320bb56?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzcyUyMGNvdXBsZXxlbnwwfHx8fDE3NTUzMjI1MTV8MA&ixlib=rb-4.1.0&q=85"
   },
   services: [
     {
@@ -54,6 +55,50 @@ export const mockData = {
         "Compteurs à prépaiement",
         "Solutions performantes sur mesure"
       ]
+    }
+  ],
+  gallery: [
+    {
+      id: 1,
+      title: "Panneau de Contrôle Électrique",
+      description: "Installation et maintenance de panneaux électriques professionnels",
+      image: "https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxlbGVjdHJpY2FsJTIwd29ya3xlbnwwfHx8fDE3NTUzMjI0NzB8MA&ixlib=rb-4.1.0&q=85",
+      category: "Installation"
+    },
+    {
+      id: 2,
+      title: "Électricien Professionnel",
+      description: "Nos techniciens qualifiés avec équipements de sécurité",
+      image: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxlbGVjdHJpY2FsJTIwd29ya3xlbnwwfHx8fDE3NTUzMjI0NzB8MA&ixlib=rb-4.1.0&q=85",
+      category: "Formation"
+    },
+    {
+      id: 3,
+      title: "Équipements de Test",
+      description: "Tests et diagnostics avec équipements de précision",
+      image: "https://images.unsplash.com/photo-1553873002-785d775854c9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxlbGVjdHJpY2FsJTIwd29ya3xlbnwwfHx8fDE3NTUzMjI0NzB8MA&ixlib=rb-4.1.0&q=85",
+      category: "Tests"
+    },
+    {
+      id: 4,
+      title: "Travaux de Terrain",
+      description: "Installation et maintenance d'infrastructures électriques",
+      image: "https://images.unsplash.com/photo-1530240852689-f7a9c6d9f6c7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHw0fHxlbGVjdHJpY2FsJTIwd29ya3xlbnwwfHx8fDE3NTUzMjI0NzB8MA&ixlib=rb-4.1.0&q=85",
+      category: "Infrastructure"
+    },
+    {
+      id: 5,
+      title: "Câblage Professionnel",
+      description: "Installation de systèmes électriques complexes",
+      image: "https://images.unsplash.com/photo-1635335874521-7987db781153?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHxlbGVjdHJpY2FsJTIwaW5zdGFsbGF0aW9ufGVufDB8fHx8MTc1NTMyMjQ3NXww&ixlib=rb-4.1.0&q=85",
+      category: "Installation"
+    },
+    {
+      id: 6,
+      title: "Diagnostic Électrique",
+      description: "Mesures et contrôles de qualité électrique",
+      image: "https://images.unsplash.com/photo-1565608438257-fac3c27beb36?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHw0fHxlbGVjdHJpY2FsJTIwaW5zdGFsbGF0aW9ufGVufDB8fHx8MTc1NTMyMjQ3NXww&ixlib=rb-4.1.0&q=85",
+      category: "Tests"
     }
   ],
   differentiators: [

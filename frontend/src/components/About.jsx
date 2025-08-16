@@ -6,11 +6,11 @@ import { mockData } from './mock';
 
 const About = () => {
   return (
-    <section id="a-propos" className="py-20 bg-gradient-to-br from-slate-50 to-amber-50">
+    <section id="a-propos" className="py-20 bg-gradient-to-br from-slate-50 to-slate-100">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-4">
+          <div className="inline-flex items-center bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium mb-4">
             <Building className="h-4 w-4 mr-2" />
             À Propos de Nous
           </div>
@@ -23,13 +23,39 @@ const About = () => {
           </p>
         </div>
 
+        {/* CEO Section */}
+        <div className="mb-16">
+          <div className="text-center mb-12">
+            <h3 className="text-2xl font-bold text-slate-900 mb-4">Notre Direction</h3>
+            <div className="max-w-md mx-auto">
+              <img
+                src={mockData.company.ceoImage}
+                alt="Direction Step Up Skills SARL"
+                className="w-full h-64 object-cover rounded-2xl shadow-xl mb-6"
+              />
+              <div className="bg-white p-6 rounded-xl shadow-lg border">
+                <h4 className="text-xl font-bold text-slate-900 mb-2">Direction Générale</h4>
+                <p className="text-slate-600 mb-4">
+                  Sous la direction d'une équipe expérimentée, Step Up Skills SARL s'engage 
+                  à fournir des services électriques de qualité supérieure et une formation 
+                  professionnelle reconnue.
+                </p>
+                <Badge className="bg-red-600 text-white">
+                  <Award className="h-4 w-4 mr-2" />
+                  Leadership d'Excellence
+                </Badge>
+              </div>
+            </div>
+          </div>
+        </div>
+
         {/* Company Info Grid */}
         <div className="grid lg:grid-cols-2 gap-12 mb-16">
           {/* Left - Company Description */}
           <div className="space-y-6">
             <div>
               <h3 className="text-2xl font-bold text-slate-900 mb-4 flex items-center">
-                <Lightbulb className="h-6 w-6 text-amber-500 mr-3" />
+                <Lightbulb className="h-6 w-6 text-red-500 mr-3" />
                 Notre Expertise
               </h3>
               <p className="text-slate-700 leading-relaxed mb-4">
@@ -70,8 +96,8 @@ const About = () => {
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
-                  <div className="bg-amber-100 p-3 rounded-full mr-4">
-                    <Target className="h-6 w-6 text-amber-600" />
+                  <div className="bg-red-100 p-3 rounded-full mr-4">
+                    <Target className="h-6 w-6 text-red-600" />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900">Notre Mission</h3>
                 </div>
@@ -125,7 +151,7 @@ const About = () => {
             {mockData.differentiators.map((item, index) => (
               <Card key={index} className="text-center border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
                 <CardContent className="p-8">
-                  <div className="bg-gradient-to-r from-amber-500 to-orange-600 text-white text-2xl font-bold rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                  <div className="bg-gradient-to-r from-red-600 to-red-700 text-white text-2xl font-bold rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
                     {item.number}
                   </div>
                   <h4 className="text-xl font-bold text-slate-900 mb-4">{item.title}</h4>
@@ -136,18 +162,18 @@ const About = () => {
           </div>
         </div>
 
-        {/* Professional Image */}
+        {/* Professional Achievement */}
         <div className="text-center">
-          <img
-            src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzU1MzIxNDEyfDA&ixlib=rb-4.1.0&q=85"
-            alt="Leadership professionnel Step Up Skills"
-            className="w-full max-w-2xl mx-auto h-96 object-cover rounded-2xl shadow-2xl"
-          />
-          <div className="mt-8">
-            <Badge className="bg-green-100 text-green-800 px-4 py-2">
+          <div className="bg-gradient-to-r from-slate-900 to-slate-800 rounded-2xl p-8 text-white">
+            <Badge className="bg-green-600 text-white px-4 py-2 mb-4">
               <Award className="h-4 w-4 mr-2" />
               Agrément Ministère de l'Énergie
             </Badge>
+            <h3 className="text-2xl font-bold mb-4">Reconnaissance Officielle</h3>
+            <p className="text-slate-300 max-w-2xl mx-auto">
+              Step Up Skills SARL bénéficie de l'agrément du Ministère de l'Énergie de la République 
+              Démocratique du Congo comme prestataire de services qualifié dans le secteur électrique.
+            </p>
           </div>
         </div>
       </div>
