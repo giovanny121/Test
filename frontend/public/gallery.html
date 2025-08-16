@@ -1,0 +1,65 @@
+<!-- Gallery Section -->
+<section id="galerie" class="gallery">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge">
+                <i data-lucide="camera"></i>
+                <span data-translate="gallery.badge">Nos Réalisations</span>
+            </div>
+            <h2 class="section-title" data-translate="gallery.title">Galerie de Nos Travaux</h2>
+            <p class="section-description" data-translate="gallery.description">
+                Découvrez quelques-unes de nos réalisations dans le domaine électrique. 
+                Chaque projet témoigne de notre expertise et de notre engagement envers l'excellence.
+            </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all" data-translate="gallery.filter.all">Tout</button>
+            <button class="filter-btn" data-filter="installation" data-translate="gallery.filter.installation">Installation</button>
+            <button class="filter-btn" data-filter="formation" data-translate="gallery.filter.formation">Formation</button>
+            <button class="filter-btn" data-filter="tests" data-translate="gallery.filter.tests">Tests</button>
+            <button class="filter-btn" data-filter="infrastructure" data-translate="gallery.filter.infrastructure">Infrastructure</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- Gallery items will be populated by JavaScript -->
+        </div>
+
+        <!-- Statistics -->
+        <div class="gallery-stats">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label" data-translate="gallery.stat1">Projets Électriques</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">15+</div>
+                <div class="stat-label" data-translate="gallery.stat2">Années d'Expérience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label" data-translate="gallery.stat3">Techniciens Formés</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label" data-translate="gallery.stat4">Satisfaction Client</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery Modal -->
+<div id="gallery-modal" class="gallery-modal">
+    <div class="modal-content">
+        <button class="modal-close" id="modal-close">
+            <i data-lucide="x"></i>
+        </button>
+        <img id="modal-image" src="" alt="">
+        <div class="modal-info">
+            <div class="modal-badge" id="modal-category"></div>
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,163 @@
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <div class="section-header">
+            <div class="section-badge">
+                <i data-lucide="message-square"></i>
+                <span data-translate="contact.badge">Contactez-Nous</span>
+            </div>
+            <h2 class="section-title" data-translate="contact.title">Démarrons Votre Projet</h2>
+            <p class="section-description" data-translate="contact.description">
+                Contactez nos experts pour discuter de vos besoins en services électriques, 
+                formation ou équipements. Devis gratuit sous 24h.
+            </p>
+        </div>
+
+        <div class="contact-content">
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+                <div class="form-header">
+                    <i data-lucide="send"></i>
+                    <h3 data-translate="contact.form.title">Demander un Devis</h3>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nom" data-translate="contact.form.name">Nom complet *</label>
+                            <input type="text" id="nom" name="nom" required placeholder="">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-translate="contact.form.email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telephone" data-translate="contact.form.phone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" placeholder="+243 XX XXX XXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="entreprise" data-translate="contact.form.company">Entreprise</label>
+                            <input type="text" id="entreprise" name="entreprise" placeholder="">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service" data-translate="contact.form.service">Service souhaité</label>
+                        <select id="service" name="service">
+                            <option value="" data-translate="contact.form.service_placeholder">Sélectionnez un service</option>
+                            <option value="services-tests" data-translate="contact.form.service1">Services & Tests</option>
+                            <option value="formation" data-translate="contact.form.service2">Formation Professionnelle</option>
+                            <option value="equipements" data-translate="contact.form.service3">Vente d'Équipements</option>
+                            <option value="consultation" data-translate="contact.form.service4">Consultation Technique</option>
+                            <option value="autre" data-translate="contact.form.service5">Autre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" data-translate="contact.form.message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder=""></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="submit-btn">
+                        <span data-translate="contact.form.submit">Envoyer la Demande</span>
+                        <i data-lucide="send"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <!-- Contact Cards -->
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <div class="contact-icon phone">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact.info.phone.title">Téléphone</h4>
+                            <p>+243 84 470 0551</p>
+                            <p>+243 82 518 6688</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon email">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact.info.email.title">Email</h4>
+                            <p>services@suskillscompany.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon address">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact.info.address.title">Adresse</h4>
+                            <p data-translate="contact.info.address.full">
+                                Block E03, Camps Laurent Désiré Kabila. Q:CPA-Commune de Mont Ngafula, Kinshasa – République Démocratique du Congo
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon website">
+                            <i data-lucide="globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-translate="contact.info.website.title">Site Web</h4>
+                            <p>www.suskills.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Business Hours -->
+                <div class="business-hours">
+                    <div class="hours-icon">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <div class="hours-content">
+                        <h4 data-translate="contact.hours.title">Heures d'Ouverture</h4>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span data-translate="contact.hours.weekdays">Lundi - Vendredi:</span>
+                                <span>8h00 - 17h00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span data-translate="contact.hours.saturday">Samedi:</span>
+                                <span>8h00 - 12h00</span>
+                            </div>
+                            <div class="hours-item">
+                                <span data-translate="contact.hours.sunday">Dimanche:</span>
+                                <span class="closed" data-translate="contact.hours.closed">Fermé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="social-media">
+                    <h4 data-translate="contact.social.title">Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link whatsapp" title="WhatsApp">
+                            <i data-lucide="message-square"></i>
+                        </a>
+                        <a href="#" class="social-link facebook" title="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="social-info">
+                        <p>WhatsApp: +243 84 470 0551, +243 82 518 6688</p>
+                        <p>Facebook: Step Up Skills</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
