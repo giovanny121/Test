@@ -24,7 +24,7 @@ const Services = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-4">
+          <div className="inline-flex items-center bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium mb-4">
             <Settings className="h-4 w-4 mr-2" />
             Nos Domaines d'Expertise
           </div>
@@ -47,10 +47,10 @@ const Services = () => {
                 className="group hover:shadow-xl transition-all duration-300 border-0 shadow-lg hover:-translate-y-2"
               >
                 <CardHeader className="text-center pb-4">
-                  <div className="mx-auto mb-4 p-4 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-xl w-fit group-hover:scale-110 transition-transform">
+                  <div className="mx-auto mb-4 p-4 bg-gradient-to-r from-red-600 to-red-700 text-white rounded-xl w-fit group-hover:scale-110 transition-transform">
                     <IconComponent className="h-8 w-8" />
                   </div>
-                  <CardTitle className="text-xl font-bold text-slate-900 group-hover:text-amber-600 transition-colors">
+                  <CardTitle className="text-xl font-bold text-slate-900 group-hover:text-red-600 transition-colors">
                     {service.title}
                   </CardTitle>
                   <CardDescription className="text-slate-600">
@@ -68,7 +68,7 @@ const Services = () => {
                   </div>
                   <Button 
                     variant="outline" 
-                    className="w-full mt-6 group-hover:bg-amber-50 group-hover:border-amber-500 group-hover:text-amber-700 transition-colors"
+                    className="w-full mt-6 group-hover:bg-red-50 group-hover:border-red-500 group-hover:text-red-700 transition-colors"
                     onClick={scrollToContact}
                   >
                     En savoir plus
@@ -126,7 +126,7 @@ const Services = () => {
         </div>
 
         {/* CTA Section */}
-        <div className="text-center bg-gradient-to-r from-slate-50 to-amber-50 rounded-2xl p-8">
+        <div className="text-center bg-gradient-to-r from-slate-50 to-slate-100 rounded-2xl p-8">
           <h3 className="text-2xl font-bold text-slate-900 mb-4">
             Besoin d'un Service Personnalisé ?
           </h3>
@@ -137,7 +137,7 @@ const Services = () => {
           <Button
             size="lg"
             onClick={scrollToContact}
-            className="bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white px-8 py-4 text-lg font-semibold"
+            className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white px-8 py-4 text-lg font-semibold"
           >
             Demander un Devis Gratuit
           </Button>

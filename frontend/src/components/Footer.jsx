@@ -32,7 +32,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="lg:col-span-2">
             <div className="flex items-center space-x-3 mb-6">
-              <div className="bg-gradient-to-r from-amber-500 to-orange-600 p-3 rounded-lg">
+              <div className="bg-gradient-to-r from-red-600 to-red-700 p-3 rounded-lg">
                 <Zap className="h-8 w-8 text-white" />
               </div>
               <div>
@@ -59,6 +59,7 @@ const Footer = () => {
               {[
                 { name: 'Accueil', id: 'accueil' },
                 { name: 'Services', id: 'services' },
+                { name: 'Galerie', id: 'galerie' },
                 { name: 'À Propos', id: 'a-propos' },
                 { name: 'Clients', id: 'clients' },
                 { name: 'Contact', id: 'contact' }
@@ -66,7 +67,7 @@ const Footer = () => {
                 <button
                   key={link.id}
                   onClick={() => scrollToSection(link.id)}
-                  className="block text-slate-300 hover:text-amber-400 transition-colors"
+                  className="block text-slate-300 hover:text-red-400 transition-colors"
                 >
                   {link.name}
                 </button>
@@ -97,28 +98,28 @@ const Footer = () => {
         <div className="border-t border-slate-700 mt-12 pt-8">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="flex items-center space-x-3">
-              <Phone className="h-5 w-5 text-amber-400" />
+              <Phone className="h-5 w-5 text-red-400" />
               <div>
                 <p className="text-xs text-slate-400 uppercase">Téléphone</p>
                 <p className="text-slate-200 text-sm">{mockData.contact.phones[0]}</p>
               </div>
             </div>
             <div className="flex items-center space-x-3">
-              <Mail className="h-5 w-5 text-amber-400" />
+              <Mail className="h-5 w-5 text-red-400" />
               <div>
                 <p className="text-xs text-slate-400 uppercase">Email</p>
                 <p className="text-slate-200 text-sm">{mockData.contact.email}</p>
               </div>
             </div>
             <div className="flex items-center space-x-3">
-              <Globe className="h-5 w-5 text-amber-400" />
+              <Globe className="h-5 w-5 text-red-400" />
               <div>
                 <p className="text-xs text-slate-400 uppercase">Site Web</p>
                 <p className="text-slate-200 text-sm">{mockData.contact.website}</p>
               </div>
             </div>
             <div className="flex items-center space-x-3">
-              <MapPin className="h-5 w-5 text-amber-400" />
+              <MapPin className="h-5 w-5 text-red-400" />
               <div>
                 <p className="text-xs text-slate-400 uppercase">Localisation</p>
                 <p className="text-slate-200 text-sm">Kinshasa, RDC</p>
@@ -151,7 +152,7 @@ const Footer = () => {
             </div>
             <Button
               onClick={() => scrollToSection('contact')}
-              className="bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white px-6 py-2"
+              className="bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white px-6 py-2"
             >
               Demander un Devis
             </Button>
@@ -169,7 +170,7 @@ const Footer = () => {
             <div className="flex items-center space-x-6">
               <button
                 onClick={scrollToTop}
-                className="bg-amber-600 hover:bg-amber-700 p-2 rounded-full transition-colors"
+                className="bg-red-600 hover:bg-red-700 p-2 rounded-full transition-colors"
                 title="Retour en haut"
               >
                 <ArrowUp className="h-4 w-4 text-white" />

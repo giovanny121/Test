@@ -85,17 +85,17 @@ const Contact = () => {
       icon: Globe,
       title: "Site Web",
       details: [mockData.contact.website],
-      color: "text-purple-600",
-      bgColor: "bg-purple-100"
+      color: "text-slate-600",
+      bgColor: "bg-slate-100"
     }
   ];
 
   return (
-    <section id="contact" className="py-20 bg-gradient-to-br from-slate-50 to-amber-50">
+    <section id="contact" className="py-20 bg-gradient-to-br from-slate-50 to-slate-100">
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-flex items-center bg-amber-100 text-amber-800 px-4 py-2 rounded-full text-sm font-medium mb-4">
+          <div className="inline-flex items-center bg-red-100 text-red-800 px-4 py-2 rounded-full text-sm font-medium mb-4">
             <MessageSquare className="h-4 w-4 mr-2" />
             Contactez-Nous
           </div>
@@ -113,7 +113,7 @@ const Contact = () => {
           <Card className="border-0 shadow-xl">
             <CardHeader>
               <CardTitle className="text-2xl font-bold text-slate-900 flex items-center">
-                <Send className="h-6 w-6 text-amber-500 mr-3" />
+                <Send className="h-6 w-6 text-red-500 mr-3" />
                 Demander un Devis
               </CardTitle>
             </CardHeader>
@@ -187,7 +187,7 @@ const Contact = () => {
                     name="service"
                     value={formData.service}
                     onChange={handleInputChange}
-                    className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-transparent"
+                    className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                   >
                     <option value="">Sélectionnez un service</option>
                     <option value="services-tests">Services & Tests</option>
@@ -216,7 +216,7 @@ const Contact = () => {
                 <Button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white py-3 text-lg font-semibold"
+                  className="w-full bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white py-3 text-lg font-semibold"
                 >
                   {isSubmitting ? (
                     <>
@@ -263,7 +263,7 @@ const Contact = () => {
             <Card className="border-0 shadow-lg">
               <CardContent className="p-6">
                 <div className="flex items-start space-x-4">
-                  <div className="bg-amber-100 text-amber-600 p-3 rounded-full flex-shrink-0">
+                  <div className="bg-blue-100 text-blue-600 p-3 rounded-full flex-shrink-0">
                     <Clock className="h-6 w-6" />
                   </div>
                   <div>
